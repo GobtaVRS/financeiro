@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Controle Financeiro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>💸 Minhas Finanças</h1>
+  <p>Controle pessoal</p>
+</header>
+
+<main>
+
+<section class="saldo">
+  <span>Saldo atual</span>
+  <h2 id="saldoAtual">R$ 0,00</h2>
+</section>
+
+<section class="card">
+  <h3>Saldo inicial</h3>
+  <input id="saldoInicial" type="number" placeholder="Digite seu saldo">
+  <button id="btnSaldo">Salvar saldo</button>
+</section>
+
+<section class="card">
+  <h3>Novo lançamento</h3>
+  <input id="descricao" placeholder="Descrição">
+  <input id="valor" type="number" placeholder="Valor">
+  <select id="tipo">
+    <option value="entrada">Entrada</option>
+    <option value="saida">Saída</option>
+  </select>
+  <button id="btnAdicionar">Adicionar</button>
+</section>
+
+<section class="card">
+  <h3>📋 Histórico</h3>
+  <div id="lista"></div>
+</section>
+
+<section class="card">
+  <h3>📊 Entradas x Saídas</h3>
+  <canvas id="graficoBarra"></canvas>
+</section>
+
+<section class="card">
+  <h3>🍕 Distribuição</h3>
+  <canvas id="graficoPizza"></canvas>
+</section>
+
+<section class="card">
+  <h3>📈 Evolução do Saldo</h3>
+  <canvas id="graficoLinha"></canvas>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+*{
+  box-sizing:border-box;
+  font-family:-apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body{
+  margin:0;
+  background:#000;
+  color:#fff;
+}
+
+header{
+  padding:20px;
+}
+
+header p{
+  color:#9ca3af;
+}
+
+main{
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.saldo{
+  background:linear-gradient(135deg,#1e1b4b,#020617);
+  border-radius:22px;
+  padding:22px;
+  text-align:center;
+}
+
+.saldo span{
+  color:#c7d2fe;
+}
+
+.saldo h2{
+  font-size:34px;
+  margin-top:8px;
+}
+
+.card{
+  background:#020617;
+  border-radius:22px;
+  padding:16px;
+}
+
+input, select, button{
+  width:100%;
+  margin-top:10px;
+  padding:14px;
+  border-radius:16px;
+  border:none;
+  font-size:16px;
+}
+
+button{
+  background:#6366f1;
+  color:#fff;
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  margin-top:14px;
+}
+
+.item small{
+  color:#9ca3af;
+  font-size:12px;
+}
+
+.entrada{ color:#22c55e }
+.saida{ color:#ef4444 }
+
+canvas{
+  width:100%!important;
+  height:240px!important;
+}
